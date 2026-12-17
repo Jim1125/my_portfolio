@@ -113,6 +113,26 @@
                     <span>gabardajames6@gmail.com</span>
                     <b>Copy email ↗</b>
                 </button>
+                <form class="contact-form" action="https://formsubmit.co/gabardajames6@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New portfolio contact message">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+                    <label>
+                        <span>Name</span>
+                        <input type="text" name="name" autocomplete="name" required>
+                    </label>
+                    <label>
+                        <span>Email</span>
+                        <input type="email" name="email" autocomplete="email" required>
+                    </label>
+                    <label class="message-field">
+                        <span>Message</span>
+                        <textarea name="message" rows="5" required></textarea>
+                    </label>
+                    <button class="send-button" type="submit">Send message <span>↗</span></button>
+                </form>
             </div>
         </section>
     </main>
