@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of an aspiring IT professional">
+    <title>James Angelo B. Gabarda | IT Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <div class="grain" aria-hidden="true"></div>
+
+    <nav class="nav" aria-label="Main navigation">
+        <a class="logo" href="#home" aria-label="Back to top">JG<span>.</span></a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Toggle color theme">
+            <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span></span> Available for opportunities</p>
+                <h1>Building thoughtful <em>digital experiences.</em></h1>
+                <p class="hero-text">Aspiring IT professional passionate about technology, problem-solving, and creating useful solutions.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+                    <a class="text-link" href="#contact">Let's talk <span>→</span></a>
+                </div>
+            </div>
+
+            <div class="hero-art reveal" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="profile-card">
+                    <span class="code-mark">&lt;/&gt;</span>
+                    <p>James Angelo<br>B. Gabarda</p>
+                    <small>IT Enthusiast</small>
+                </div>
+                <div class="float-tag tag-one">Python</div>
+                <div class="float-tag tag-two">HTML &amp; CSS</div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="section-heading reveal">
+                <p>01 / About</p>
+                <h2>Curiosity turned into<br><em>continuous learning.</em></h2>
+            </div>
+            <div class="about-grid reveal">
+                <p class="lead">I am a driven technology enthusiast seeking to launch a career in IT.</p>
+                <p>I enjoy understanding how systems work, solving practical problems, and turning ideas into working projects. I am eager to learn new technologies and contribute positively to a team.</p>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading reveal">
+                <p>02 / Skills</p>
+                <h2>Tools I’m growing <em>with.</em></h2>
+            </div>
+            <div class="skills-grid reveal">
+                <article class="skill-card"><span>01</span><h3>Python</h3><p>Automation &amp; applications</p><div class="skill-line"><i style="--level:78%"></i></div></article>
+                <article class="skill-card"><span>02</span><h3>HTML &amp; CSS</h3><p>Responsive interfaces</p><div class="skill-line"><i style="--level:85%"></i></div></article>
+                <article class="skill-card"><span>03</span><h3>Networking</h3><p>Systems &amp; connectivity</p><div class="skill-line"><i style="--level:68%"></i></div></article>
+                <article class="skill-card"><span>04</span><h3>Problem Solving</h3><p>Logical &amp; analytical thinking</p><div class="skill-line"><i style="--level:82%"></i></div></article>
+                <article class="skill-card"><span>05</span><h3>AI Utilization</h3><p>Using AI tools effectively</p><div class="skill-line"><i style="--level:80%"></i></div></article>
+            </div>
+        </section>
+
+        <section class="section projects" id="projects">
+            <div class="section-heading reveal">
+                <p>03 / Projects</p>
+                <h2>Selected <em>work.</em></h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-number">01</div>
+                    <div class="project-icon">⌘</div>
+                    <div class="project-content">
+                        <p>Python · Application</p>
+                        <h3>Student Management System</h3>
+                        <span>A Python application for organizing and managing student records.</span>
+                    </div>
+                    <div class="project-arrow">↗</div>
+                </article>
+                <article class="project-card reveal" tabindex="0">
+                    <div class="project-number">02</div>
+                    <div class="project-icon">◇</div>
+                    <div class="project-content">
+                        <p>HTML · CSS · JavaScript</p>
+                        <h3>Personal Portfolio</h3>
+                        <span>A responsive, interactive website showcasing skills and projects.</span>
+                    </div>
+                    <div class="project-arrow">↗</div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="contact-inner reveal">
+                <p>04 / Contact</p>
+                <h2>Have a project or<br>opportunity? <em>Let’s talk.</em></h2>
+                <button class="email-button" type="button" data-email="gabardajames6@gmail.com">
+                    <span>gabardajames6@gmail.com</span>
+                    <b>Copy email ↗</b>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> James Angelo B. Gabarda</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js?v=2"></script>
+</body>
+</html>
